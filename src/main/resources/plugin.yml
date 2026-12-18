@@ -1,0 +1,18 @@
+name: CraftGuide
+version: 1.0.0
+main: com.minecraftwork.craftguide.CraftGuidePlugin
+api-version: '1.20'
+author: MinecraftWork
+description: 合成配方查询菜单 - /craftguide 打开箱子界面浏览所有可合成物品的配方
+folia-supported: false
+
+commands:
+  craftguide:
+    description: 打开合成配方查询菜单
+    usage: /craftguide [物品名称]
+    aliases: [cg, recipes, recipe]
+
+permissions:
+  craftguide.use:
+    description: 允许使用 /craftguide 打开配方查询菜单
+    default: true

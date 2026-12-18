@@ -1,0 +1,44 @@
+# ============================================================
+#  CraftGuide - 合成配方查询菜单
+#  Paper 1.20.1
+#
+#  修改后请执行 /craftguide reload 或重启服务器。
+# ============================================================
+
+# 界面语言: zh_CN (简体中文) 或 en_US (English)
+# 对应 lang/zh_CN.yml 与 lang/en_US.yml,可自行编辑里面的文字。
+language: zh_CN
+
+# 菜单设置
+gui:
+  # 菜单标题
+  title: "&8合成配方查询"
+  # 每页显示多少个物品(必须是 7 的倍数,推荐 28 / 35 / 42)
+  # 行数 = items-per-page / 7 + 2
+  items-per-page: 28
+  # 是否在物品图标的说明里显示配方数量
+  show-recipe-count: true
+  # 是否默认只显示"能在工作台/熔炉里做出来"的物品
+  # false = 显示全部物品(包括不能合成的原材料)
+  only-craftable: true
+
+# 配方详情页设置
+recipe:
+  # 是否显示"配方类型"(工作台配方 / 熔炉配方 / 营火配方 ...)
+  show-recipe-type: true
+  # 是否显示"产出数量"
+  show-result-amount: true
+  # 配方详情页玻璃板填充颜色(装饰用)
+  filler-material: GRAY_STAINED_GLASS_PANE
+
+# 指令设置
+command:
+  # 打开菜单时是否发送提示消息
+  send-open-message: false
+  # 是否允许 /craftguide reload
+  allow-reload: true
+
+# 搜索设置
+search:
+  # 搜索结果最多显示多少个物品
+  max-results: 210

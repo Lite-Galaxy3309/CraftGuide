@@ -1,0 +1,86 @@
+# CraftGuide English language file
+# Supports & color codes. {xxx} are placeholders, do not remove them.
+
+prefix: "&8[&6CraftGuide&8] &r"
+
+command:
+  no-permission: "&cYou do not have permission to use this command."
+  player-only: "&cThis command can only be used by a player."
+  usage: "&eUsage: &f/craftguide [item] &7or &f/craftguide search <query>"
+  open: "&aOpened the crafting recipe menu for you."
+  reloaded: "&aConfiguration and language files reloaded."
+  reload-disabled: "&cReloading is disabled in the configuration."
+  unknown-subcommand: "&cUnknown subcommand: &f{input}"
+
+search:
+  not-found: "&cNo craftable item matched &f{query}&c."
+  results: "&aFound &f{count} &aitems matching &f{query}&a."
+  empty-query: "&cPlease enter a search term."
+  too-many: "&eToo many results, showing the first &f{count}&e. Please be more specific."
+
+menu:
+  title: "&8Crafting Recipes"
+  search-title: "&8Results: {query}"
+  prev: "&a<- Previous Page"
+  next: "&aNext Page ->"
+  prev-lore: "&7Currently on page &f{page}"
+  next-lore: "&7Currently on page &f{page}"
+  page-info: "&ePage &f{page} &e/ &f{pages}"
+  page-info-lore: "&7Total &f{total} &7items"
+  search-button: "&bSearch Items"
+  search-button-lore: |-
+    &7Click and type a keyword in chat
+    &7e.g. &fstick&7, &fdiamond pickaxe&7, &fstone
+  close: "&cClose Menu"
+  close-lore: "&7Click to close"
+  back: "&a<- Back to item list"
+  back-lore: "&7Return to the previous screen"
+  info: "&bRecipe Browser"
+  info-lore: |-
+    &7This menu contains the recipes of
+    &7every craftable item on the server.
+    &7Click an item to view its recipe.
+  empty: "&cNo craftable items found."
+  empty-lore: "&7Check 'only-craftable' in the config"
+
+item:
+  craftable: "&a✔ Craftable"
+  not-craftable: "&c✘ Not craftable"
+  recipe-count: "&7Recipes: &f{count}"
+  click-view: "&eClick to view recipe"
+  no-recipe: "&7No recipe available for this item"
+
+recipe:
+  detail-title: "&8Recipe: {item}"
+  type: "&7Recipe type: &f{type}"
+  amount: "&7Result amount: &f{amount}"
+  ingredients: "&7Ingredients:"
+  ingredient-line: "&8 - &f{item} &8x{amount}"
+  shapeless: "&7(shapeless)"
+  grid-hint: "&8The 3x3 grid above shows the layout"
+  furnace-hint: "&8Smelt the ingredient in a furnace"
+  unavailable: "&cNo recipe to display for this item."
+  source-workbench: "&7Crafted at: &fCrafting Table"
+  source-furnace: "&7Crafted at: &fFurnace / Blast Furnace / Smoker"
+  source-campfire: "&7Crafted at: &fCampfire"
+  source-stonecutting: "&7Crafted at: &fStonecutter"
+  source-smithing: "&7Crafted at: &fSmithing Table"
+  source-special: "&7Crafted via: &fSpecial recipe (ingredients chosen at craft time)"
+  result-label: "&aResult"
+  variant-prev: "&a<- Previous recipe"
+  variant-next: "&aNext recipe ->"
+  variant-counter: "&eRecipe &f{current} &e/ &f{total}"
+  variant-total: "&7This item has &f{total} &7recipes"
+
+type:
+  crafting: "Crafting Table"
+  furnace: "Furnace"
+  blast_furnace: "Blast Furnace"
+  smoker: "Smoker"
+  campfire: "Campfire"
+  stonecutting: "Stonecutting"
+  smithing: "Smithing"
+  shaped: "Shaped Crafting"
+  shapeless: "Shapeless Crafting"
+  special: "Special Recipe"
+  unknown: "Unknown"
